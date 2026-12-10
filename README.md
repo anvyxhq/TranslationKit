@@ -1,13 +1,13 @@
 # TranslationKit
 
-A small `async/await` façade over Apple's Translation framework for on-device text translation.
+A small `async/await` wrapper for Apple's Translation framework. It translates text on the device.
 
 ## Features
 
 - **`Translator`** — attach once near the app root with `.translationHost(_:)`, then translate from anywhere with `async/await`.
 - **`TranslationAvailability`** — check language support and download status.
 - **`LanguageDetection`** — detect the language of a text.
-- **`PlaceholderMasking`** — keeps format placeholders such as `%@` and `%1$d` intact through translation; if they cannot be restored, the source text is returned.
+- **`PlaceholderMasking`** — keeps format placeholders such as `%@` and `%1$d` unchanged in the translation. If it cannot restore them, it returns the source text.
 
 ## Requirements
 
